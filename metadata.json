@@ -1,0 +1,8 @@
+{
+  "name": "Kempo Contact - Gestión de Alumnos",
+  "description": "Sistema de gestión para gimnasio Kempo Contact (Fernando Peñailillo - Pesas | Funcional): control de alumnos, membresías, mensualidades y pagos con base de datos en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
